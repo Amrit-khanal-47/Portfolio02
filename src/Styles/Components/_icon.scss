@@ -1,0 +1,21 @@
+.iconswrapper{
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 10rem;
+  width: 100%;
+
+  &-details{
+    border-top: 2px solid #afafb2;
+    border-bottom: 2px solid #afafb2;
+    height: 100%;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: $heading;
+    
+  }
+   
+}

@@ -1,0 +1,44 @@
+.HeroSectionwrwpper{
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.HeroSectionwrwpperdetails{
+    width: 80%;
+    height: 70%;
+   display: flex;
+   flex-wrap: wrap;
+    justify-content: space-between;
+ 
+
+   &-content{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 3rem;
+
+  
+   
+   }
+ .HeroSectionwrwpperdetails-video {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+    width: 45%;
+    height: 100%;
+     overflow: hidden;
+  video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+
+
+
+ }}}
