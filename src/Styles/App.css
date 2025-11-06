@@ -122,36 +122,43 @@ p {
 
 .skillwrapper {
   margin-top: 5px;
-  height: 80vh;
+  width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 .skillwrapper-details {
   width: 90%;
-  height: 60%;
   display: flex;
   justify-content: space-around;
   align-items: center;
+  gap: 2rem;
+  margin: 5rem;
+}
+@media (max-width: 1200px) {
+  .skillwrapper-details {
+    flex-direction: column;
+    height: auto;
+  }
 }
 .skillwrapper-details-content {
-  width: 20%;
-  height: 80%;
+  height: auto;
+  width: 15rem;
   display: flex;
   flex-direction: column;
-  justify-content: space-around;
-  gap: 1.5rem;
+  justify-content: center;
+  gap: 1.5 rem;
   align-items: center;
   transition: transform 0.3s ease;
+  padding: 5px;
 }
 .skillwrapper-details-content:hover {
   transform: translateY(-10px);
 }
-.skillwrapper-details-content-img {
-  background-size: cover;
-  background-position: center;
-  width: 45%;
-  height: 40%;
+
+img {
+  width: 150px;
+  height: 130ppx;
 }
 
 .footer {

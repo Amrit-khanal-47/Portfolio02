@@ -2,7 +2,7 @@ import { useState } from 'react'
 import NabBar from './Components/NabBar'
 import HeroSection from './Components/HeroSection'  
 import Icons from './Components/Icons'
-import Skill from './Components/skill'
+import Skill from './Components/Skill'
 import Footer from './Components/Footer'
 import About from './Components/About'
 
