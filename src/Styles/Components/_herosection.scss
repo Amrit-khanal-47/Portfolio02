@@ -1,6 +1,7 @@
 .HeroSectionwrwpper{
     width: 100%;
-    height: 80vh;
+    height: auto;
+    margin: 70px 0;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -8,10 +9,17 @@
 }
 .HeroSectionwrwpperdetails{
     width: 80%;
-    height: 70%;
    display: flex;
    flex-wrap: wrap;
-    justify-content: space-between;
+    justify-content: center;
+    align-items: center;
+
+    @media(max-width: $xl){
+            flex-direction: column;
+            gap: 5rem;
+        }
+        
+    
  
 
    &-content{
@@ -21,7 +29,15 @@
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
-    gap: 3rem;
+    gap: 2rem;
+
+     @media(max-width: $xl){
+          h1{
+             color: $primary-color;
+    font-size: $heading;
+    font-weight: $font-semibold;
+          }
+        }
 
   
    
